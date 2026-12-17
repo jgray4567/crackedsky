@@ -1,5 +1,25 @@
 [
   {
+    "date": "Fri, Sep 11 2026 at 6 PM",
+    "parsedDate": "2026-09-11T18:00:00.000Z",
+    "endDate": "2026-09-11T21:00:00.000Z",
+    "title": "Live Music: Cracked Sky @ Eavesdrop Brewery",
+    "venue": "Eavesdrop Brewery",
+    "location": "Yorkshire, VA",
+    "url": "https://www.facebook.com/CrackedSkyRockBand/events",
+    "description": "Cracked Sky \u2014 hard rock / grunge, 6-9 PM"
+  },
+  {
+    "date": "Sat, Sep 19 2026 at 12:30 PM",
+    "parsedDate": "2026-09-19T12:30:00.000Z",
+    "endDate": "2026-09-19T23:00:00.000Z",
+    "title": "Goatober Oktoberfest w/ Cracked Sky at Screaming Goats Farm & Brewery",
+    "venue": "Screaming Goats Farm & Brewery",
+    "location": "Amissville, VA",
+    "url": "https://www.facebook.com/share/1cuCksnsuy/",
+    "description": "First-ever Goatober celebration! Steins up, flannels on \u2014 fall starts here. Oktoberfest spirit at the farm with fall beer releases, bratwurst & pretzel specials, stein holding competition, flannel contest, lawn games, live music from Cracked Sky, goat feeding, and more. Family-friendly fun."
+  },
+  {
     "date": "Sat, Dec 12 2026 at 7 PM",
     "parsedDate": "2026-12-12T19:00:00.000Z",
     "endDate": "2026-12-12T22:00:00.000Z",
@@ -7,6 +27,16 @@
     "venue": "Strangeways Brewing",
     "location": "Fredericksburg, VA",
     "url": "https://www.facebook.com/share/18JYw2psQe/",
-    "description": "Cracked Sky — hard rock / grunge, 7-10 PM"
+    "description": "Cracked Sky \u2014 hard rock / grunge, 7-10 PM"
+  },
+  {
+    "date": "Sat, Feb 6 2027 at 5:30 PM",
+    "parsedDate": "2027-02-06T17:30:00.000Z",
+    "endDate": "2027-02-06T20:30:00.000Z",
+    "title": "Cracked Sky at Death Ridge Brewery",
+    "venue": "Death Ridge Brewery",
+    "location": "Jeffersonton, VA",
+    "url": "https://www.facebook.com/CrackedSkyRockBand/events",
+    "description": "Cracked Sky \u2014 hard rock / grunge, 5:30-8:30 PM at Death Ridge Brewery, 5255 Higher Ground Trail, Jeffersonton, VA."
   }
 ]
